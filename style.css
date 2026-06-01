@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 12%;
+    background-color:  rgb(146, 142, 199);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    transition: top 0.4s;
+}
+.logo{
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.logo:hover{
+    color: rgb(2, 2, 87);
+    text-shadow: 0 0 25px rgb(2, 2, 87);
+    transform: scale(1.1);
+}
+span{
+    color: rgb(2, 2, 87);
+}
+.navbar a{
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin: 0 20px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s ease;
+}
+.navbar a:hover,
+.navbar a.active{
+    color: rgb(2, 2, 87);
+    border-bottom: 3px solid rgb(2, 2, 87);
+}
+.contact{
+    padding: 10px 28px;
+    background-color: white;
+    color: black;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+.contact:hover{
+    background-color: rgb(2, 2, 87);
+    color: white;
+    box-shadow: 0 0 20px rgb(2, 2, 87);
+}
+.home{
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(241, 241, 241);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5em;
+    padding: 120px 12% 50px;
+}
+.home-content{
+    max-width: 700px;
+}
+.home-content h3{
+    font-size: 30px;
+}
+.home-content h1{
+    font-size: 50px;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+.home-content p{
+    font-size: 18px;
+    margin: 25px 0 30px;
+    line-height: 1.7;
+}
+.btn-box{
+    display: flex;
+}
+.btn-1{
+    padding: 15px 28px;
+    background-color: rgb(2, 2, 87);
+    color: white;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    cursor: pointer;    
+}
+.btn-1:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    box-shadow: 0 0 25px rgb(63, 63, 143);
+}
+.img-box img{
+    width: 350px;
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgb(63, 63, 143);
+}
+.img-box img,
+.about-img img{
+    max-width: 100%;
+    height: auto;
+}
+::-webkit-scrollbar{
+    width: 12px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgb(2, 2, 87);
+}
+::-webkit-scrollbar-track{
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.about{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5em;
+    padding: 100px 12%;
+    background-color: rgba(158, 156, 193, 0.948);
+    color: white;
+}
+.about-img img{
+    width: 650px;
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgb(2, 2, 87);
+}
+.about-content h2{
+     color: black;
+    font-size: 42px;
+    margin-bottom: 10px;
+    
+}
+.about-content h3{
+    color: black;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.about-content p{
+     color: black;
+    font-size: 18px;
+    line-height: 1.8;
+}
+.skills{
+    padding: 80px 12%;
+}
+.skills h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.skill{
+    font-size: 18px;
+    line-height: 1.8;
+}
+.projects{
+    padding: 80px 12%;
+    background-color: rgba(158, 156, 193, 0.948);
+}
+.projects h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.project{
+    font-size: 18px;
+    line-height: 1.8;
+}
+.project h3{
+    color: rgb(2, 2, 87);
+    margin-bottom: 10px;
+}
+.resume{
+    padding: 80px 12%;
+    text-align: center;
+}
+.resume h2{
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+.resume a{
+    display: inline-block;
+    padding: 15px 25px;
+    background-color:Black;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+.resume a:hover{
+    background-color: rgb(63, 63, 143);
+    box-shadow: 0 0 25px rgb(63, 63, 143);
+}
+.contact-form{
+    background-color:  rgba(158, 156, 193, 0.948);
+    color: white;
+    padding: 80px 12%;
+}
+.contact-form h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+.contact-form form{
+    max-width: 700px;
+    margin: auto;
+}
+.contact-form form .input-box{
+    display: flex;
+    flex-direction: column;
+}
+.contact-form form .input-box input,
+.contact-form form textarea{
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+.contact-form textarea{
+    resize: none;
+}
+.contact-form .btn-1{
+    background-color: white;
+    color: black;
+}
+.contact-form .btn-1:hover{
+    background-color: rgb(2, 2, 87);
+    color: white;
+}
+.footer{
+    background-color: white;
+    color: rgb(15, 15, 15);
+    text-align: center;
+    padding: 25px;
+    line-height: 2;
+}
+.footer a{
+    color: black;
+    font-weight: bold;
+}
+@media(max-width:768px){
+    .header{
+        padding: 20px 5%;
+    }
+    .navbar{
+        display: none;
+    }
+    .home{
+        flex-direction: column;
+        text-align: center;
+        gap: 3em;
+        padding: 140px 8% 50px;
+    }
+    .home-content h1{
+        font-size: 35px;
+    }
+    .about{
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-content h3{
+        font-size: 32px;
+    }
+    .img-box img,
+    .about-img img{
+        width: 250px;
+    }
+    .skills,
+    .projects,
+    .resume,
+    .contact-form{
+        padding: 60px 8%;
+    }
+}
